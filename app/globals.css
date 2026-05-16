@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #030712;
+  --color-background-dark: #0b0b0f;
+  --color-background-teal: #0b0f0e;
+  --color-background-card: #0d0f14;
+  --color-foreground: #ffffff;
+  --color-muted: #94a3b8;
+  --color-accent-purple: #8b5cf6;
+  --color-accent-cyan: #22d3ee;
+  --color-accent-green: #22c55e;
+  
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+:root {
+  --background: #030712;
+  --foreground: #ffffff;
+}
+
+body {
+  background-color: #030712;
+  color: #ffffff;
+}
+
+@layer utilities {
+  .glass {
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .glass-glow {
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 15px rgba(34, 211, 238, 0.15);
+  }
+
+  .neon-glow-cyan {
+    box-shadow: 0 0 15px rgba(34, 211, 238, 0.5);
+  }
+
+  .neon-glow-purple {
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.5);
+  }
+
+  .text-gradient {
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    background-image: linear-gradient(to right, #8b5cf6, #22d3ee);
+  }
+}
